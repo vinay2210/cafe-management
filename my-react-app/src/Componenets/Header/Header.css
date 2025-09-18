@@ -1,0 +1,47 @@
+/* :root { */
+  /* Colors */
+  /* --primary-color: #3b141c;
+  --secondary-color: #f3961c;
+  --dark-color: #252525;
+  --white-color: #fff;
+  --light-gray-color: #f2f2f2; */
+      /* Site Max-Width */
+      /* --site-max-width: 1300px;
+    }
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  background: var(--dark-color);
+}
+
+nav {
+  display: flex;
+  padding: 15px 0 15px 20px;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  max-width: var(--site-max-width);
+}
+
+nav .nav_logo a {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+nav .nav_logo a img {
+  max-width: 55px;
+}
+
+nav .nav_logo h2 {
+  color: var(--white-color);
+  font-weight: 600;
+  font-size: 32px;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+} */

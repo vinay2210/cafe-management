@@ -1,0 +1,65 @@
+/* .whyUs {
+    background-color: #ffffff;
+    padding: 60px 0;
+  }
+  
+  .sectionTitle {
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .sectionContainer {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .whyContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .whyItems {
+    flex: 1 1 calc(33.333% - 20px);
+    background: white;
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  
+  .whyItems img {
+    max-width: 100px;
+    margin-bottom: 20px;
+  }
+  
+  .whyUsText h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .whyUsText p {
+    font-size: 16px;
+  }
+  
+  .whyItems:hover {
+    transform: translateY(-10px);
+  }
+  
+  @media (max-width: 768px) {
+    .whyItems {
+      flex: 1 1 calc(50% - 20px);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .whyItems {
+      flex: 1 1 100%;
+    }
+  }
+   */
